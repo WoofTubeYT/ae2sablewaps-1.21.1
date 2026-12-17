@@ -4,7 +4,6 @@ import appeng.api.util.DimensionalBlockPos;
 import appeng.helpers.WirelessTerminalMenuHost;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import dev.ryanhcode.sable.companion.SableCompanion;
-
 import org.joml.Vector3d;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
